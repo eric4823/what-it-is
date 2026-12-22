@@ -1,277 +1,178 @@
 {
   "schema_version": 1,
   "status": "research_only",
-  "generated_at": "2026-12-19T06:07:42.170991+00:00",
-  "session_date": "2026-12-18",
-  "message": "일봉 113거래일 분석 · 연구 후보 350개 · 오늘 기준 보통주 스냅샷 · 15:45 매수 신호가 아님",
+  "generated_at": "2026-12-22T07:31:16.350598+00:00",
+  "session_date": "2026-12-21",
+  "message": "일봉 113거래일 분석 · 연구 후보 148개 · 오늘 기준 보통주 스냅샷 · 15:45 매수 신호가 아님",
   "coverage": {
-    "scanned": 5105,
-    "total": 5283
+    "scanned": 5111,
+    "total": 5279
   },
   "candidates": [
     {
-      "ticker": "JLHL",
+      "ticker": "CODX",
       "kind": "CONTINUATION",
       "score": 8,
-      "close": 14.37,
-      "dollar_volume": 4366080,
-      "cmf5": 0.4569,
-      "rvol_med5": 3.474,
+      "close": 0.6089,
+      "dollar_volume": 3312055,
+      "cmf5": 0.6081,
+      "rvol_med5": 3.82,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처",
+        "연속형 거래량 확대"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "XTIA",
+      "kind": "CONTINUATION",
+      "score": 8,
+      "close": 1.01,
+      "dollar_volume": 1937764,
+      "cmf5": 0.7127,
+      "rvol_med5": 3.384,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처",
+        "연속형 거래량 확대"
+      ],
+      "risks": [
+        "거래대금이 낮아 실제 체결 어려울 수 있음"
+      ]
+    },
+    {
+      "ticker": "HAWK",
+      "kind": "FIRST_MOVE",
+      "score": 7,
+      "close": 23.0,
+      "dollar_volume": 104883783,
+      "cmf5": 0.4326,
+      "rvol_med5": 2.841,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "TRTX",
+      "kind": "FIRST_MOVE",
+      "score": 7,
+      "close": 6.92,
+      "dollar_volume": 48430761,
+      "cmf5": 0.4226,
+      "rvol_med5": 4.396,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "XRX",
+      "kind": "FIRST_MOVE",
+      "score": 7,
+      "close": 1.07,
+      "dollar_volume": 40468161,
+      "cmf5": 0.4993,
+      "rvol_med5": 3.023,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "SANA",
+      "kind": "FIRST_MOVE",
+      "score": 7,
+      "close": 2.98,
+      "dollar_volume": 39086481,
+      "cmf5": 0.4497,
+      "rvol_med5": 4.48,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "PAYS",
+      "kind": "FIRST_MOVE",
+      "score": 7,
+      "close": 16.55,
+      "dollar_volume": 38614417,
+      "cmf5": 0.7809,
+      "rvol_med5": 3.322,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "AMSF",
+      "kind": "FIRST_MOVE",
+      "score": 7,
+      "close": 19.38,
+      "dollar_volume": 37321435,
+      "cmf5": 0.4783,
+      "rvol_med5": 5.018,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "CSAI",
+      "kind": "CONTINUATION",
+      "score": 7,
+      "close": 1.49,
+      "dollar_volume": 36928723,
+      "cmf5": 0.4642,
+      "rvol_med5": 17.06,
       "reasons": [
         "CMF(5) 강세",
         "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
         "20일 신고가",
         "연속형 거래량 확대"
       ],
-      "risks": []
+      "risks": [
+        "5거래일 상승률 +80% 초과"
+      ]
     },
     {
-      "ticker": "NCT",
-      "kind": "CONTINUATION",
-      "score": 8,
-      "close": 8.05,
-      "dollar_volume": 2612154,
-      "cmf5": 0.5317,
-      "rvol_med5": 4.078,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "연속형 거래량 확대"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "T",
+      "ticker": "EVC",
       "kind": "FIRST_MOVE",
       "score": 7,
-      "close": 23.62,
-      "dollar_volume": 2228757887,
-      "cmf5": 0.5946,
-      "rvol_med5": 2.151,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "RGTI",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 13.21,
-      "dollar_volume": 487243842,
-      "cmf5": 0.398,
-      "rvol_med5": 2.04,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "LUMN",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 5.3,
-      "dollar_volume": 175023880,
-      "cmf5": 0.6047,
-      "rvol_med5": 2.199,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "MIR",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 20.02,
-      "dollar_volume": 151159973,
-      "cmf5": 0.3659,
-      "rvol_med5": 2.668,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "EXK",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 8.59,
-      "dollar_volume": 146420723,
-      "cmf5": 0.5105,
-      "rvol_med5": 2.464,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "RUN",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 8.13,
-      "dollar_volume": 127129414,
-      "cmf5": 0.3969,
-      "rvol_med5": 2.166,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "BFLY",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 6.61,
-      "dollar_volume": 89919220,
-      "cmf5": 0.4591,
-      "rvol_med5": 4.056,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "VISN",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 4.41,
-      "dollar_volume": 86372561,
-      "cmf5": 0.5803,
-      "rvol_med5": 4.713,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "AVEX",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 18.14,
-      "dollar_volume": 76977366,
-      "cmf5": 0.4112,
-      "rvol_med5": 3.551,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "ADEA",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 18.02,
-      "dollar_volume": 65378811,
-      "cmf5": 0.2721,
-      "rvol_med5": 2.263,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "SIND",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 12.5,
-      "dollar_volume": 49541721,
-      "cmf5": 0.8591,
-      "rvol_med5": 22.555,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "UNIT",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 4.66,
-      "dollar_volume": 36895955,
-      "cmf5": 0.1502,
-      "rvol_med5": 2.241,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "GDYN",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 15.59,
-      "dollar_volume": 34647195,
-      "cmf5": 0.4251,
-      "rvol_med5": 1.726,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "HLIT",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 11.32,
-      "dollar_volume": 24925415,
-      "cmf5": 0.2618,
-      "rvol_med5": 3.088,
+      "close": 11.25,
+      "dollar_volume": 28599562,
+      "cmf5": 0.5377,
+      "rvol_med5": 2.283,
       "reasons": [
         "CMF(5) 강세",
         "단기 CMF 우위",
@@ -285,10 +186,10 @@
       "ticker": "MRAM",
       "kind": "FIRST_MOVE",
       "score": 7,
-      "close": 13.08,
-      "dollar_volume": 18575614,
-      "cmf5": 0.2701,
-      "rvol_med5": 3.391,
+      "close": 13.98,
+      "dollar_volume": 10822237,
+      "cmf5": 0.579,
+      "rvol_med5": 1.848,
       "reasons": [
         "CMF(5) 강세",
         "단기 CMF 우위",
@@ -299,342 +200,29 @@
       "risks": []
     },
     {
-      "ticker": "AIP",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 21.26,
-      "dollar_volume": 16901216,
-      "cmf5": 0.2269,
-      "rvol_med5": 1.644,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "SHEN",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 10.48,
-      "dollar_volume": 12924151,
-      "cmf5": 0.309,
-      "rvol_med5": 2.084,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "TBI",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 12.48,
-      "dollar_volume": 11210436,
-      "cmf5": 0.6787,
-      "rvol_med5": 2.369,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "IMSR",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 2.95,
-      "dollar_volume": 9418010,
-      "cmf5": 0.402,
-      "rvol_med5": 1.897,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "MASS",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 11.04,
-      "dollar_volume": 9404035,
-      "cmf5": 0.6098,
-      "rvol_med5": 4.096,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "MNTN",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 6.12,
-      "dollar_volume": 8884644,
-      "cmf5": 0.5449,
-      "rvol_med5": 1.704,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "ITG",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 7.5,
-      "dollar_volume": 7509456,
-      "cmf5": 0.6468,
-      "rvol_med5": 2.223,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "LFMD",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 1.8,
-      "dollar_volume": 7219872,
-      "cmf5": 0.2118,
-      "rvol_med5": 3.239,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "RELL",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 18.27,
-      "dollar_volume": 6203463,
-      "cmf5": 0.397,
-      "rvol_med5": 1.658,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "FEAM",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 3.89,
-      "dollar_volume": 5357312,
-      "cmf5": 0.4612,
-      "rvol_med5": 3.354,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "STIM",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 1.92,
-      "dollar_volume": 4901868,
-      "cmf5": 0.5655,
-      "rvol_med5": 1.629,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "KPLT",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 11.39,
-      "dollar_volume": 4073264,
-      "cmf5": 0.4973,
-      "rvol_med5": 2.824,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "OPRX",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 8.33,
-      "dollar_volume": 3680782,
-      "cmf5": 0.6047,
-      "rvol_med5": 1.671,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "WETO",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 1.04,
-      "dollar_volume": 3372575,
-      "cmf5": 0.239,
-      "rvol_med5": 3.126,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "MX",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 2.88,
-      "dollar_volume": 3067699,
-      "cmf5": 0.4554,
-      "rvol_med5": 2.262,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "YDES",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 8.3,
-      "dollar_volume": 2755848,
-      "cmf5": 0.802,
-      "rvol_med5": 5.272,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": []
-    },
-    {
-      "ticker": "IMC",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 11.02,
-      "dollar_volume": 1312313,
-      "cmf5": 0.7372,
-      "rvol_med5": 12.806,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": [
-        "거래대금이 낮아 실제 체결 어려울 수 있음"
-      ]
-    },
-    {
-      "ticker": "KXIN",
-      "kind": "FIRST_MOVE",
-      "score": 7,
-      "close": 4.96,
-      "dollar_volume": 1282052,
-      "cmf5": 0.4777,
-      "rvol_med5": 2.419,
-      "reasons": [
-        "CMF(5) 강세",
-        "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
-      ],
-      "risks": [
-        "거래대금이 낮아 실제 체결 어려울 수 있음"
-      ]
-    },
-    {
-      "ticker": "XTIA",
+      "ticker": "TWG",
       "kind": "CONTINUATION",
       "score": 7,
-      "close": 0.9967,
-      "dollar_volume": 1265320,
-      "cmf5": 0.6195,
-      "rvol_med5": 2.239,
+      "close": 1.56,
+      "dollar_volume": 9335144,
+      "cmf5": 0.2236,
+      "rvol_med5": 36.983,
       "reasons": [
         "CMF(5) 강세",
         "단기 CMF 우위",
         "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처",
-        "20일 신고가"
+        "연속형 거래량 확대"
       ],
-      "risks": [
-        "거래대금이 낮아 실제 체결 어려울 수 있음"
-      ]
+      "risks": []
     },
     {
-      "ticker": "CULP",
+      "ticker": "SMWB",
       "kind": "FIRST_MOVE",
       "score": 7,
-      "close": 4.44,
-      "dollar_volume": 1085454,
-      "cmf5": 0.547,
-      "rvol_med5": 2.565,
+      "close": 8.72,
+      "dollar_volume": 9064922,
+      "cmf5": 0.2185,
+      "rvol_med5": 2.666,
       "reasons": [
         "CMF(5) 강세",
         "단기 CMF 우위",
@@ -642,18 +230,67 @@
         "종가가 당일 고가 근처",
         "20일 신고가"
       ],
-      "risks": [
-        "거래대금이 낮아 실제 체결 어려울 수 있음"
-      ]
+      "risks": []
     },
     {
-      "ticker": "BESS",
+      "ticker": "WBTN",
       "kind": "FIRST_MOVE",
       "score": 7,
-      "close": 2.84,
-      "dollar_volume": 1082613,
-      "cmf5": 0.3362,
-      "rvol_med5": 3.889,
+      "close": 9.6,
+      "dollar_volume": 5645632,
+      "cmf5": 0.3962,
+      "rvol_med5": 1.741,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "ALTI",
+      "kind": "FIRST_MOVE",
+      "score": 7,
+      "close": 2.28,
+      "dollar_volume": 4816219,
+      "cmf5": 0.4683,
+      "rvol_med5": 7.839,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "SND",
+      "kind": "FIRST_MOVE",
+      "score": 7,
+      "close": 5.13,
+      "dollar_volume": 3182492,
+      "cmf5": 0.4885,
+      "rvol_med5": 3.758,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "CKX",
+      "kind": "FIRST_MOVE",
+      "score": 7,
+      "close": 16.35,
+      "dollar_volume": 1769890,
+      "cmf5": 0.7018,
+      "rvol_med5": 10.775,
       "reasons": [
         "CMF(5) 강세",
         "단기 CMF 우위",
@@ -666,13 +303,51 @@
       ]
     },
     {
-      "ticker": "YYAI",
+      "ticker": "LFCR",
+      "kind": "FIRST_MOVE",
+      "score": 7,
+      "close": 6.56,
+      "dollar_volume": 1705653,
+      "cmf5": 0.5968,
+      "rvol_med5": 1.863,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": [
+        "거래대금이 낮아 실제 체결 어려울 수 있음"
+      ]
+    },
+    {
+      "ticker": "CTGG",
+      "kind": "FIRST_MOVE",
+      "score": 7,
+      "close": 14.32,
+      "dollar_volume": 1670924,
+      "cmf5": 0.6743,
+      "rvol_med5": 1.636,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": [
+        "거래대금이 낮아 실제 체결 어려울 수 있음"
+      ]
+    },
+    {
+      "ticker": "ZVIA",
       "kind": "FIRST_MOVE",
       "score": 7,
       "close": 1.02,
-      "dollar_volume": 692854,
-      "cmf5": 0.647,
-      "rvol_med5": 6.108,
+      "dollar_volume": 1350474,
+      "cmf5": 0.575,
+      "rvol_med5": 2.557,
       "reasons": [
         "CMF(5) 강세",
         "단기 CMF 우위",
@@ -685,13 +360,13 @@
       ]
     },
     {
-      "ticker": "LBTYB",
+      "ticker": "DNMX",
       "kind": "FIRST_MOVE",
       "score": 7,
-      "close": 17.0,
-      "dollar_volume": 560158,
-      "cmf5": 0.8414,
-      "rvol_med5": 17.099,
+      "close": 10.215,
+      "dollar_volume": 1307980,
+      "cmf5": 0.9881,
+      "rvol_med5": 5.455,
       "reasons": [
         "CMF(5) 강세",
         "단기 CMF 우위",
@@ -704,13 +379,13 @@
       ]
     },
     {
-      "ticker": "JXG",
+      "ticker": "JOB",
       "kind": "FIRST_MOVE",
       "score": 7,
-      "close": 16.9,
-      "dollar_volume": 525725,
-      "cmf5": 0.5576,
-      "rvol_med5": 7.308,
+      "close": 7.28,
+      "dollar_volume": 859323,
+      "cmf5": 0.4341,
+      "rvol_med5": 22.103,
       "reasons": [
         "CMF(5) 강세",
         "단기 CMF 우위",
@@ -723,66 +398,113 @@
       ]
     },
     {
-      "ticker": "TTD",
+      "ticker": "ALUB",
       "kind": "FIRST_MOVE",
-      "score": 6,
-      "close": 15.5,
-      "dollar_volume": 409194275,
-      "cmf5": 0.2372,
-      "rvol_med5": 2.432,
+      "score": 7,
+      "close": 10.28,
+      "dollar_volume": 756947,
+      "cmf5": 0.8237,
+      "rvol_med5": 17.152,
       "reasons": [
         "CMF(5) 강세",
         "단기 CMF 우위",
         "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처"
+        "종가가 당일 고가 근처",
+        "20일 신고가"
       ],
-      "risks": []
+      "risks": [
+        "거래대금이 낮아 실제 체결 어려울 수 있음"
+      ]
     },
     {
-      "ticker": "OKLO",
+      "ticker": "WENC",
       "kind": "FIRST_MOVE",
-      "score": 6,
-      "close": 21.89,
-      "dollar_volume": 378974665,
-      "cmf5": 0.4771,
-      "rvol_med5": 2.266,
+      "score": 7,
+      "close": 10.13,
+      "dollar_volume": 732136,
+      "cmf5": 0.823,
+      "rvol_med5": 19.019,
       "reasons": [
         "CMF(5) 강세",
         "단기 CMF 우위",
         "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처"
+        "종가가 당일 고가 근처",
+        "20일 신고가"
       ],
-      "risks": []
+      "risks": [
+        "거래대금이 낮아 실제 체결 어려울 수 있음"
+      ]
     },
     {
-      "ticker": "AG",
+      "ticker": "SNT",
       "kind": "FIRST_MOVE",
-      "score": 6,
-      "close": 11.38,
-      "dollar_volume": 315793355,
-      "cmf5": 0.3053,
-      "rvol_med5": 2.474,
+      "score": 7,
+      "close": 2.48,
+      "dollar_volume": 625794,
+      "cmf5": 0.6308,
+      "rvol_med5": 8.025,
       "reasons": [
         "CMF(5) 강세",
         "단기 CMF 우위",
         "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처"
+        "종가가 당일 고가 근처",
+        "20일 신고가"
       ],
-      "risks": []
+      "risks": [
+        "거래대금이 낮아 실제 체결 어려울 수 있음"
+      ]
     },
     {
-      "ticker": "PURR",
+      "ticker": "UZX",
       "kind": "FIRST_MOVE",
-      "score": 6,
-      "close": 8.16,
-      "dollar_volume": 274217418,
-      "cmf5": 0.5175,
-      "rvol_med5": 2.45,
+      "score": 7,
+      "close": 2.95,
+      "dollar_volume": 620065,
+      "cmf5": 0.855,
+      "rvol_med5": 13.301,
       "reasons": [
         "CMF(5) 강세",
         "단기 CMF 우위",
         "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처"
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": [
+        "거래대금이 낮아 실제 체결 어려울 수 있음"
+      ]
+    },
+    {
+      "ticker": "CLNN",
+      "kind": "FIRST_MOVE",
+      "score": 7,
+      "close": 5.04,
+      "dollar_volume": 619403,
+      "cmf5": 0.3321,
+      "rvol_med5": 1.763,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": [
+        "거래대금이 낮아 실제 체결 어려울 수 있음"
+      ]
+    },
+    {
+      "ticker": "ONDS",
+      "kind": "FIRST_MOVE",
+      "score": 6,
+      "close": 5.15,
+      "dollar_volume": 352717819,
+      "cmf5": 0.2789,
+      "rvol_med5": 1.816,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "20일 신고가"
       ],
       "risks": []
     },
@@ -790,10 +512,10 @@
       "ticker": "PL",
       "kind": "FIRST_MOVE",
       "score": 6,
-      "close": 13.23,
-      "dollar_volume": 261170853,
-      "cmf5": 0.3518,
-      "rvol_med5": 1.325,
+      "close": 14.14,
+      "dollar_volume": 256048348,
+      "cmf5": 0.6053,
+      "rvol_med5": 1.215,
       "reasons": [
         "CMF(5) 강세",
         "단기 CMF 우위",
@@ -803,13 +525,13 @@
       "risks": []
     },
     {
-      "ticker": "AM",
+      "ticker": "TAC",
       "kind": "FIRST_MOVE",
       "score": 6,
-      "close": 20.94,
-      "dollar_volume": 239582890,
-      "cmf5": 0.3716,
-      "rvol_med5": 4.605,
+      "close": 15.4,
+      "dollar_volume": 67189744,
+      "cmf5": 0.5269,
+      "rvol_med5": 3.208,
       "reasons": [
         "CMF(5) 강세",
         "단기 CMF 우위",
@@ -819,29 +541,125 @@
       "risks": []
     },
     {
-      "ticker": "UUUU",
+      "ticker": "GENI",
       "kind": "FIRST_MOVE",
       "score": 6,
-      "close": 5.91,
-      "dollar_volume": 222986791,
-      "cmf5": 0.3903,
-      "rvol_med5": 3.938,
+      "close": 6.8,
+      "dollar_volume": 61275705,
+      "cmf5": 0.3723,
+      "rvol_med5": 1.253,
       "reasons": [
         "CMF(5) 강세",
         "단기 CMF 우위",
-        "중앙값 RVOL 상승",
-        "종가가 당일 고가 근처"
+        "종가가 당일 고가 근처",
+        "20일 신고가"
       ],
       "risks": []
     },
     {
-      "ticker": "RPD",
+      "ticker": "TDOC",
       "kind": "FIRST_MOVE",
       "score": 6,
-      "close": 20.34,
-      "dollar_volume": 203393202,
-      "cmf5": 0.2104,
-      "rvol_med5": 4.514,
+      "close": 9.04,
+      "dollar_volume": 54889181,
+      "cmf5": 0.3293,
+      "rvol_med5": 1.559,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "COUR",
+      "kind": "FIRST_MOVE",
+      "score": 6,
+      "close": 4.11,
+      "dollar_volume": 40302960,
+      "cmf5": 0.2963,
+      "rvol_med5": 1.742,
+      "reasons": [
+        "CMF(5) 강세",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "ADTN",
+      "kind": "FIRST_MOVE",
+      "score": 6,
+      "close": 7.25,
+      "dollar_volume": 36102527,
+      "cmf5": 0.4413,
+      "rvol_med5": 1.275,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "ANGX",
+      "kind": "FIRST_MOVE",
+      "score": 6,
+      "close": 5.36,
+      "dollar_volume": 28505094,
+      "cmf5": 0.5081,
+      "rvol_med5": 1.572,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "LYNX",
+      "kind": "FIRST_MOVE",
+      "score": 6,
+      "close": 17.49,
+      "dollar_volume": 27761907,
+      "cmf5": 0.4664,
+      "rvol_med5": 2.696,
+      "reasons": [
+        "CMF(5) 강세",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "SATL",
+      "kind": "FIRST_MOVE",
+      "score": 6,
+      "close": 3.08,
+      "dollar_volume": 26557305,
+      "cmf5": 0.6274,
+      "rvol_med5": 1.514,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "MUX",
+      "kind": "FIRST_MOVE",
+      "score": 6,
+      "close": 10.46,
+      "dollar_volume": 26477194,
+      "cmf5": 0.3363,
+      "rvol_med5": 2.26,
       "reasons": [
         "CMF(5) 강세",
         "단기 CMF 우위",
@@ -851,13 +669,191 @@
       "risks": []
     },
     {
-      "ticker": "SMR",
+      "ticker": "LAC",
       "kind": "FIRST_MOVE",
       "score": 6,
-      "close": 3.1,
-      "dollar_volume": 202888285,
-      "cmf5": 0.2672,
-      "rvol_med5": 2.148,
+      "close": 1.19,
+      "dollar_volume": 26200358,
+      "cmf5": 0.4249,
+      "rvol_med5": 1.777,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "METC",
+      "kind": "FIRST_MOVE",
+      "score": 6,
+      "close": 6.23,
+      "dollar_volume": 25460550,
+      "cmf5": 0.2663,
+      "rvol_med5": 2.23,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "BKSY",
+      "kind": "FIRST_MOVE",
+      "score": 6,
+      "close": 19.8,
+      "dollar_volume": 25433458,
+      "cmf5": 0.4947,
+      "rvol_med5": 1.224,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "APPS",
+      "kind": "FIRST_MOVE",
+      "score": 6,
+      "close": 8.56,
+      "dollar_volume": 19951831,
+      "cmf5": 0.5449,
+      "rvol_med5": 1.312,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "KYIV",
+      "kind": "FIRST_MOVE",
+      "score": 6,
+      "close": 12.32,
+      "dollar_volume": 9628368,
+      "cmf5": 0.1701,
+      "rvol_med5": 1.679,
+      "reasons": [
+        "CMF(5) 강세",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "KITT",
+      "kind": "FIRST_MOVE",
+      "score": 6,
+      "close": 1.0,
+      "dollar_volume": 7994600,
+      "cmf5": 0.205,
+      "rvol_med5": 56.926,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "20일 신고가"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "USDE",
+      "kind": "FIRST_MOVE",
+      "score": 6,
+      "close": 5.16,
+      "dollar_volume": 6957579,
+      "cmf5": 0.2697,
+      "rvol_med5": 1.762,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "CAAP",
+      "kind": "FIRST_MOVE",
+      "score": 6,
+      "close": 24.69,
+      "dollar_volume": 5521683,
+      "cmf5": 0.2386,
+      "rvol_med5": 1.619,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "ITG",
+      "kind": "FIRST_MOVE",
+      "score": 6,
+      "close": 7.75,
+      "dollar_volume": 5458859,
+      "cmf5": 0.7101,
+      "rvol_med5": 1.564,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "EVAC",
+      "kind": "FIRST_MOVE",
+      "score": 6,
+      "close": 10.45,
+      "dollar_volume": 5435024,
+      "cmf5": 0.9792,
+      "rvol_med5": 97.16,
+      "reasons": [
+        "CMF(5) 강세",
+        "단기 CMF 우위",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처"
+      ],
+      "risks": []
+    },
+    {
+      "ticker": "XHLD",
+      "kind": "FIRST_MOVE",
+      "score": 6,
+      "close": 2.14,
+      "dollar_volume": 4632918,
+      "cmf5": 0.2444,
+      "rvol_med5": 3.642,
+      "reasons": [
+        "CMF(5) 강세",
+        "중앙값 RVOL 상승",
+        "종가가 당일 고가 근처",
+        "20일 신고가"
+      ],
+      "risks": [
+        "5거래일 상승률 +80% 초과"
+      ]
+    },
+    {
+      "ticker": "RAC",
+      "kind": "FIRST_MOVE",
+      "score": 6,
+      "close": 10.67,
+      "dollar_volume": 4531069,
+      "cmf5": 0.9923,
+      "rvol_med5": 635.711,
       "reasons": [
         "CMF(5) 강세",
         "단기 CMF 우위",
